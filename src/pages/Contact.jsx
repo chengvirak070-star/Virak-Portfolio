@@ -14,7 +14,7 @@ function Contact() {
   const [loading, setLoading] = useState(false);
 
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText('virakbczin05@gmail.com');
+    navigator.clipboard.writeText('chengvirak070@gmail.com');
     setCopied(true);
     setTimeout(() => setCopied(false), 2500);
   };
@@ -47,7 +47,7 @@ function Contact() {
         </svg>
       ),
       title: 'Email',
-      value: 'virakbczin05@gmail.com',
+      value: 'chengvirak070@gmail.com',
       actionText: 'Copy Email',
       action: handleCopyEmail,
       isButton: true
